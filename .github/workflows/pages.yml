@@ -38,6 +38,7 @@ jobs:
         working-directory: feed
       - run: |
           mkdir -p site
+          cp feed/public/n.webp site/n.webp
           cp feed/public/n.gif site/n.gif
           touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
